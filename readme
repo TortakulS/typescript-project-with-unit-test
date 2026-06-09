@@ -1,24 +1,50 @@
 # TypeScript Merge Project
 
-โปรเจกต์นี้เขียนด้วยภาษา **TypeScript** เพื่อแก้ไขโจทย์ปัญหาการรวม (Merge) อาร์เรย์จำนวน 3 ก้อนที่เรียงลำดับมาแล้ว ให้กลายเป็นอาร์เรย์เดียวยาวต่อเนื่องที่เรียงจาก **น้อยไปมาก (Ascending)** 
-และตรวจสอบความถูกต้องผ่าน **Jest Unit Test** 
+โปรเจกต์นี้พัฒนาด้วย **TypeScript** เพื่อแก้โจทย์การรวมอาร์เรย์จำนวน 3 ชุดที่ถูกจัดเรียงมาแล้ว
+ให้กลายเป็นอาร์เรย์เดียวที่เรียงลำดับแบบ **Ascending (น้อย → มาก)** โดยไม่ใช้ฟังก์ชัน `sort()`
 
-------------------------------------------------------------
+พร้อมทั้งมีการทดสอบความถูกต้องด้วย **Jest Unit Test**
 
-ขั้นตอนการติดตั้งและการตั้งค่าโปรเจกต์ (Setup)
-1. เปิด Terminal (หรือ Command Prompt) แล้วเข้าไปยังโฟลเดอร์ที่ต้องการลง project:
-    1.1 ทำการ clone project ด้วยคำสั่ง:
-        git clone https://github.com/TortakulS/typescript-project-with-unit-test.git
+---
 
-    1.2 เข้าสู่โฟว์เดอร์ project ด้วยคำสั่ง:
-        cd typescript-project-with-unit-test.git
+## 📁 Project Setup
 
-2. ติดตั้ง Dependencies ทั้งหมดตามที่ระบุไว้ใน package.json ด้วยคำสั่ง:
-    npm install
+### 1. Clone repository
 
-------------------------------------------------------------
+```bash
+git clone https://github.com/TortakulS/typescript-project-with-unit-test.git
+```
 
-ขั้นตอนการทดสอบ
-หลังจากทำการติดตั้ง Dependencies เรียบร้อย สามารถทำการทดสอบด้วยคำสั่ง:
-    npm test
+### 2. เข้าไปยังโฟลเดอร์โปรเจกต์
+
+```bash
+cd typescript-project-with-unit-test
+```
+
+### 3. ติดตั้ง dependencies
+
+```bash
+npm install
+```
+
+---
+
+## 🧪 Run Unit Tests
+
+หลังจากติดตั้ง dependencies เรียบร้อยแล้ว สามารถรันการทดสอบได้ด้วยคำสั่ง:
+
+```bash
+npm test
+```
+
+---
+
+## 🧠 แนวคิดที่ใช้
+
+* ใช้แนวคิด **Merge Algorithm**
+* ใช้ pointer ในการไล่ค่าจากแต่ละ array
+* เปรียบเทียบค่าปัจจุบันของแต่ละ collection แล้วเลือกค่าที่น้อยที่สุด
+* ทำซ้ำจนกว่าทุก array จะถูก merge ครบ
+
+---
 
